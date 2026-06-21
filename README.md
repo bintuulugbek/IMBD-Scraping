@@ -2,15 +2,7 @@
 
 This project focuses on building a complete web scraping and data engineering pipeline to extract, clean, and analyze the Top 250 Movies dataset. The goal is to transform raw web data into a structured format suitable for data analysis and visualization.
 
-The system scrapes detailed movie information including:
-🎞️ Movie title
-📅 Release year
-⭐ IMDb rating
-🗳️ Number of votes
-⏱️ Runtime duration
-🎭 Genres
-🎬 Directors
-🎭 Main actors
+The system scrapes detailed movie information including movie title, release year, IMDb rating, number of votes, runtime duration, genres, directors, and main actors.
 
 ### Technologies Used
 - Python — Core programming language
